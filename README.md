@@ -49,13 +49,21 @@ revenue, profitability, discounts, returns and customer value.
 - **UPI is taking over payments:** UPI share rose from 34.8% (2023) to
   57.0% (2025), while cash-on-delivery fell from 21.6% to 8.5%.
 
+## Visuals
+
+![Monthly revenue](outputs/charts/01_monthly_revenue.png)
+
+![Revenue by category](outputs/charts/02_revenue_by_category.png)
+
+![Discount vs margin](outputs/charts/03_discount_vs_margin.png)
+
+![Return rate](outputs/charts/04_return_rate.png)
+
 ## Project structure
 ```
 ├── generate_data.py          # reproducible simulated dataset
 ├── analysis.py               # cleaning, KPIs, segmentation, charts, Excel
 ├── sql_queries.sql           # the same questions answered in SQL
-├── resume_bullets.md         # copy-paste résumé wording
-├── interview_guide.md        # how to explain the project in interviews
 ├── data/
 │   └── ecommerce_orders.csv  # 12,000 orders, 14 columns
 └── outputs/
